@@ -27,6 +27,10 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 ### 📄 Publications
 
+- **Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience**
+  S. Pakdamansavoji, **A. Fadaeinejad**
+  *arXiv 2026* | [Paper](https://arxiv.org/abs/2611.38245)
+
 - **Real-time Appearance-based Gaze Estimation for Open Domains**
   Z. Li, Z. Liu, S. Lee, **A. Fadaeinejad**, Y. Yu
   *arXiv 2026* | [Paper](https://arxiv.org/abs/2603.26945) | [Code](https://github.com/7thChord/GazeTorch)
@@ -40,6 +44,11 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
   *CVPR 2024* | [Project Page](https://ubisoft-laforge.github.io/character/mosar/) | [Paper](https://arxiv.org/abs/2312.13091)
 
 *More work on autoregressive video generation is currently under review.*
+
+**Technical reports**
+
+- **Reproducing CycleGAN** — reproducibility study of CycleGAN on the image ↔ segmentation task (2022) | [PDF](https://aminfadaei116.github.io/assets/pdf/Projects-Reports/CycleGAN-Report.pdf)
+- **Anomaly Detection in Images using Deep Encoder-Decoder Models** — unsupervised defect detection with VAEs | [Web Page](https://aminfadaei116.github.io/projects/Deep-Learning-Course/Anomaly-Detection-Encoder/index.html)
 
 ---
 
@@ -60,7 +69,7 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 - **Video Diffusion:** DiT architectures, autoregressive / streaming generation, KV caching, flow matching, distillation (DMD, consistency models)
 - **3D / 4D Vision:** 3D & 4D Gaussian Splatting, feed-forward reconstruction (DUSt3R, MASt3R, VGGT), novel view synthesis
 - **Faces & Avatars:** face reenactment, talking heads, geometry-aware texture generation, differentiable shading
-- **Vision-Language Models:** VLM post-training and VLMs as evaluators / reasoning modules in generation pipelines
+- **Vision-Language Models:** VLM post-training, VLMs as evaluators / reasoning modules in generation pipelines, auditing VLM personas as synthetic audiences
 
 ---
 
