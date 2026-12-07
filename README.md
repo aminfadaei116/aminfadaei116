@@ -14,7 +14,7 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 ---
 
-### 🔬 Recent Work
+### Recent Work
 
 - **Video model distillation:** distilled a video diffusion model with up to **~100× inference speedup**.
 - **Autoregressive video generation:** fine-tuned AR diffusion models for **12× longer videos** while keeping high temporal consistency.
@@ -25,7 +25,7 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 ---
 
-### 📄 Publications
+### Publications
 
 - **Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience**
   S. Pakdamansavoji, **A. Fadaeinejad**
@@ -51,7 +51,7 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 ---
 
-### 🛠️ Selected Projects
+### Selected Projects
 
 - **[TensorVis3D](https://github.com/aminfadaei116/TensorVis3D)** — a fully differentiable PyTorch Gaussian Splatting renderer
   (gradients through point positions, colours, camera pose, point size, depth-of-field and colour grading) with an
@@ -63,7 +63,7 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 ---
 
-### 🧭 Research Interests
+### Research Interests
 
 - **Video Diffusion:** DiT architectures, autoregressive / streaming generation, KV caching, flow matching, distillation (DMD, consistency models)
 - **3D / 4D Vision:** 3D & 4D Gaussian Splatting, feed-forward reconstruction (DUSt3R, MASt3R, VGGT), novel view synthesis
@@ -72,7 +72,7 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 ---
 
-### 💻 Tech Stack
+### Tech Stack
 
 - **Languages:** Python, C/C++, Java
 - **Deep Learning:** PyTorch, JAX, TensorFlow, Diffusers, HuggingFace, LoRA / PEFT
