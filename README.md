@@ -47,7 +47,6 @@ and differentiable shading for digital avatars. I completed my MSc in Computer S
 
 **Technical reports**
 
-- **Reproducing CycleGAN** — reproducibility study of CycleGAN on the image ↔ segmentation task (2022) | [PDF](https://aminfadaei116.github.io/assets/pdf/Projects-Reports/CycleGAN-Report.pdf)
 - **Anomaly Detection in Images using Deep Encoder-Decoder Models** — unsupervised defect detection with VAEs | [Web Page](https://aminfadaei116.github.io/projects/Deep-Learning-Course/Anomaly-Detection-Encoder/index.html)
 
 ---
